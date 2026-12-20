@@ -1,0 +1,1 @@
+$(document).ready(function(){var n;$(".video-btn").click(function(){n=$(this).data("src")}),console.log(n),$("#myModal").on("shown.bs.modal",function(o){$("#video").attr("src",n+"?rel=0&amp;showinfo=0&amp;modestbranding=1&amp;autoplay=1")}),$("#myModal").on("hide.bs.modal",function(o){$("#video").attr("src",n)})});
